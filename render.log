@@ -1,4 +1,16 @@
-ERROR: Parser error: syntax error in file leiterhaken/leiterhaken.scad, line 1
-Can't parse file 'leiterhaken/leiterhaken.scad'!
-
-exit=1
+Geometries in cache: 19
+Geometry cache size in bytes: 217128
+CGAL Polyhedrons in cache: 3
+CGAL cache size in bytes: 3312000
+Total rendering time: 0:00:00.684
+   Top level object is a 3D object:
+   Simple:         no
+   Vertices:     1470
+   Halfedges:    4428
+   Edges:        2214
+   Halffacets:   1478
+   Facets:        739
+   Volumes:         3
+WARNING: Object may not be a valid 2-manifold and may need repair!
+EXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair
+exit=0
